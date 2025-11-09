@@ -1,0 +1,56 @@
+#EXTM3U
+
+# --- Local Louisville (legal public streams only) ---
+#EXTINF:-1 tvg-id="WHAS11" group-title="Local",WHAS 11 Louisville
+https://www.whas11.com/video/special-pages/live-stream/whas11-247-stream/417-0138e6b7-77c7-48ea-be7f-cbc3e2de6a14
+
+#EXTINF:-1 tvg-id="WLKY" group-title="Local",WLKY Louisville
+https://cdn.jwplayer.com/manifests/OrJx0H2P.m3u8
+
+# --- Sports / Racing / Outdoor ---
+#EXTINF:-1 group-title="Sports",Stadium
+https://stadium.sinclair.wurl.com/manifest/playlist.m3u8
+#EXTINF:-1 group-title="Sports",SportsGrid
+https://sportsgrid-com.samsung.wurl.com/manifest/playlist.m3u8
+#EXTINF:-1 group-title="Racing",Rev'n TV
+https://revntv-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Racing",Torque TV
+https://torque-tv.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Outdoor",Waypoint TV
+https://waypointtv-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Outdoor",Outdoor America
+https://outdooramerica-plex.amagi.tv/playlist.m3u8
+
+# --- MMA / Combat ---
+#EXTINF:-1 group-title="MMA",FITE Combat
+https://fite-fast.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="MMA",Fight Network
+https://dfw-fightnetwork-1.plex.wurl.tv/playlist.m3u8
+
+# --- Rodeo ---
+#EXTINF:-1 group-title="Rodeo",Cowboy Channel FAST
+https://cowboychannel-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Rodeo",Bull Riders Channel
+https://bullriders-samsung.amagi.tv/playlist.m3u8
+
+# --- 24/7 Shows ---
+#EXTINF:-1 group-title="24/7 Shows",Forensic Files 24/7
+https://forensicfiles-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="24/7 Shows",Unsolved Mysteries 24/7
+https://unsolvedmysteries-roku.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="24/7 Shows",Baywatch 24/7
+https://baywatch-plex.amagi.tv/playlist.m3u8
+
+# --- 24/7 Movies ---
+#EXTINF:-1 group-title="Movies",FilmRise Movies
+https://filmrise-movies.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Movies",MovieSphere
+https://moviesphere-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Movies",Gravitas Movies
+https://gravitas-movies.samsung.wurl.com/manifest/playlist.m3u8
+
+# --- Kids ---
+#EXTINF:-1 tvg-id="PBSKids" group-title="Kids",PBS Kids
+https://content.uplynk.com/channel/332f6cd593f54fef97ec1d72cb22479f.m3u8
+#EXTINF:-1 group-title="Kids",HappyKids
+https://happykids-roku.amagi.tv/playlist.m3u8
